@@ -1,60 +1,22 @@
-# DataGeo
+🌦️ Data Weather App - Frontend
+Este es el frontend de una aplicación meteorológica moderna construida con Angular 19. La aplicación permite a los usuarios consultar el pronóstico de temperatura por horas ingresando coordenadas de Latitud y Longitud, visualizando los resultados a través de gráficas interactivas.
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.15.
+🚀 Características
+Gráficas en Tiempo Real: Integración con Chart.js y ng2-charts para visualizar tendencias de temperatura.
 
-## Development server
+Interactividad: Formulario dinámico para consultar cualquier coordenada geográfica.
 
-To start a local development server, run:
+Arquitectura Moderna: Uso de Standalone Components, Signals y la función inject() de Angular 19.
 
-```bash
-ng serve
-```
+Comunicación con Backend: Conexión directa mediante HttpClient a un microservicio en .NET 9.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+🛠️ Tecnologías Utilizadas
+Angular 19.2.15 (Framework)
 
-## Code scaffolding
+Chart.js (Motor de gráficas)
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+ng2-charts (Wrapper de Angular para Chart.js)
 
-```bash
-ng generate component component-name
-```
+TypeScript (Lenguaje)
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
-# Frontend-agora
+Node.js 22 (Entorno de ejecución)
